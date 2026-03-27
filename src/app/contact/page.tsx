@@ -55,7 +55,7 @@ export default function LandingPage() {
       tag="Reach Out"
       title="We'd Love to Hear From You"
       description="Reach out to us with any questions or styling inquiries."
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/front-view-of-an-intricate-red-lace-ling-1774629382969-627ed8ba.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/front-view-of-an-intricate-red-lace-ling-1774629382969-627ed8ba.png?_wi=4"
       mediaAnimation="blur-reveal"
     />
   </div>
@@ -65,13 +65,13 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Visit Our Studio"
       description="Located in the heart of the city, our flagship boutique offers personal consultations."
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/a-soft-focus-intimate-aesthetic-shot-sym-1774629384405-017dc822.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/a-soft-focus-intimate-aesthetic-shot-sym-1774629384405-017dc822.png?_wi=3"
     />
   </div>
 
   <div id="footer" data-section="footer">
       <FooterMedia
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/a-stunning-high-fashion-portrait-of-a-mo-1774629440149-6c7c8a76.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/a-stunning-high-fashion-portrait-of-a-mo-1774629440149-6c7c8a76.png?_wi=6"
       columns={[
         {
           title: "Shop",
