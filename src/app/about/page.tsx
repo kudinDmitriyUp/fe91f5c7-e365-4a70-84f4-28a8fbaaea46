@@ -51,7 +51,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Our Heritage"
       description="Born from a passion for beauty and self-expression, we strive to bring luxury to every day."
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/a-soft-focus-intimate-aesthetic-shot-sym-1774629384405-017dc822.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/a-soft-focus-intimate-aesthetic-shot-sym-1774629384405-017dc822.png?_wi=2"
     />
   </div>
 
@@ -70,7 +70,7 @@ export default function LandingPage() {
           handle: "@anna",
           testimonial: "Absolutely stunning pieces, very comfortable.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/portrait-of-a-woman-wearing-a-robe-smili-1774629434394-0b6e9c7a.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/portrait-of-a-woman-wearing-a-robe-smili-1774629434394-0b6e9c7a.png?_wi=1",
         },
         {
           id: "t2",
@@ -78,7 +78,7 @@ export default function LandingPage() {
           handle: "@beth",
           testimonial: "The quality is simply superior.",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/portrait-of-a-woman-wearing-a-robe-smili-1774629434394-0b6e9c7a.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/portrait-of-a-woman-wearing-a-robe-smili-1774629434394-0b6e9c7a.png?_wi=2",
         },
       ]}
     />
@@ -86,7 +86,7 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer">
       <FooterMedia
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/a-stunning-high-fashion-portrait-of-a-mo-1774629440149-6c7c8a76.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/a-stunning-high-fashion-portrait-of-a-mo-1774629440149-6c7c8a76.png?_wi=5"
       columns={[
         {
           title: "Shop",
