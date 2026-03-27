@@ -44,8 +44,8 @@ export default function ShopPage() {
       title="Our Full Collection"
       description="Exquisite pieces tailored for every silhouette."
       products={[
-        { id: "shop1", brand: "Sweet Temptation", name: "Midnight Lace Bra", price: "$89", rating: 5, reviewCount: "12", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/front-view-of-an-intricate-red-lace-ling-1774629382969-627ed8ba.png" },
-        { id: "shop2", brand: "Sweet Temptation", name: "Blush Silk Panty", price: "$45", rating: 5, reviewCount: "8", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/back-view-of-a-detailed-lace-bodysuit-hi-1774629384746-8ed1cb88.png" },
+        { id: "shop1", brand: "Sweet Temptation", name: "Midnight Lace Bra", price: "$89", rating: 5, reviewCount: "12", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/front-view-of-an-intricate-red-lace-ling-1774629382969-627ed8ba.png?_wi=3" },
+        { id: "shop2", brand: "Sweet Temptation", name: "Blush Silk Panty", price: "$45", rating: 5, reviewCount: "8", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/back-view-of-a-detailed-lace-bodysuit-hi-1774629384746-8ed1cb88.png?_wi=3" },
       ]}
     />
   </div>
@@ -57,14 +57,14 @@ export default function ShopPage() {
       tag="Assistance"
       title="Need Help Finding Your Size?"
       description="Our experts are here to help you select the perfect piece."
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/a-stunning-high-fashion-portrait-of-a-mo-1774629440149-6c7c8a76.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/a-stunning-high-fashion-portrait-of-a-mo-1774629440149-6c7c8a76.png?_wi=3"
       mediaAnimation="slide-up"
     />
   </div>
 
   <div id="footer" data-section="footer">
       <FooterMedia
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/a-stunning-high-fashion-portrait-of-a-mo-1774629440149-6c7c8a76.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/a-stunning-high-fashion-portrait-of-a-mo-1774629440149-6c7c8a76.png?_wi=4"
       columns={[
         { title: "Shop", items: [{ label: "Bras", href: "/shop" }, { label: "Sets", href: "/shop" }] },
         { title: "Help", items: [{ label: "FAQ", href: "/faq" }, { label: "Contact", href: "/contact" }] },
