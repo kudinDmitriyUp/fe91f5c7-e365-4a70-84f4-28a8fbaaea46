@@ -43,6 +43,10 @@ export default function LandingPage() {
         },
       ]}
       brandName="Sweet Temptation"
+      button={{
+        text: "Contact Us",
+        href: "/contact",
+      }}
     />
   </div>
 
