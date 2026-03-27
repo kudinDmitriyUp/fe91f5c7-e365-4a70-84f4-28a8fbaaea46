@@ -7,7 +7,7 @@ import MediaAbout from '@/components/sections/about/MediaAbout';
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
 import TestimonialCardThirteen from '@/components/sections/testimonial/TestimonialCardThirteen';
 
-export default function LandingPage() {
+export default function AboutPage() {
   return (
     <ThemeProvider
         defaultButtonVariant="text-stagger"
@@ -25,24 +25,13 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarLayoutFloatingInline
       navItems={[
-        {
-          name: "Home",
-          id: "/",
-        },
-        {
-          name: "Shop",
-          id: "/shop",
-        },
-        {
-          name: "About Us",
-          id: "/about",
-        },
-        {
-          name: "Contact",
-          id: "/contact",
-        },
+        { name: "Home", id: "/" },
+        { name: "Shop", id: "/shop" },
+        { name: "About Us", id: "/about" },
+        { name: "Contact", id: "/contact" },
       ]}
       brandName="Sweet Temptation"
+      button={{ text: "Shop Now", href: "/shop" }}
     />
   </div>
 
@@ -51,7 +40,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Our Heritage"
       description="Born from a passion for beauty and self-expression, we strive to bring luxury to every day."
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/a-soft-focus-intimate-aesthetic-shot-sym-1774629384405-017dc822.png?_wi=2"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/a-soft-focus-intimate-aesthetic-shot-sym-1774629384405-017dc822.png"
     />
   </div>
 
@@ -64,56 +53,18 @@ export default function LandingPage() {
       description="Stories from women who embody elegance."
       showRating={true}
       testimonials={[
-        {
-          id: "t1",
-          name: "Anna S.",
-          handle: "@anna",
-          testimonial: "Absolutely stunning pieces, very comfortable.",
-          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/portrait-of-a-woman-wearing-a-robe-smili-1774629434394-0b6e9c7a.png?_wi=1",
-        },
-        {
-          id: "t2",
-          name: "Beth R.",
-          handle: "@beth",
-          testimonial: "The quality is simply superior.",
-          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/portrait-of-a-woman-wearing-a-robe-smili-1774629434394-0b6e9c7a.png?_wi=2",
-        },
+        { id: "t1", name: "Anna S.", handle: "@anna", testimonial: "Absolutely stunning pieces, very comfortable.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/portrait-of-a-woman-wearing-a-robe-smili-1774629434394-0b6e9c7a.png" },
+        { id: "t2", name: "Beth R.", handle: "@beth", testimonial: "The quality is simply superior.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/portrait-of-a-woman-wearing-a-robe-smili-1774629434394-0b6e9c7a.png" },
       ]}
     />
   </div>
 
   <div id="footer" data-section="footer">
       <FooterMedia
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/a-stunning-high-fashion-portrait-of-a-mo-1774629440149-6c7c8a76.png?_wi=5"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AJb0zJP2EWyuYlH5wmRP5jjTA5/a-stunning-high-fashion-portrait-of-a-mo-1774629440149-6c7c8a76.png"
       columns={[
-        {
-          title: "Shop",
-          items: [
-            {
-              label: "Bras",
-              href: "/shop",
-            },
-            {
-              label: "Sets",
-              href: "/shop",
-            },
-          ],
-        },
-        {
-          title: "Help",
-          items: [
-            {
-              label: "FAQ",
-              href: "/faq",
-            },
-            {
-              label: "Contact",
-              href: "/contact",
-            },
-          ],
-        },
+        { title: "Shop", items: [{ label: "Bras", href: "/shop" }, { label: "Sets", href: "/shop" }] },
+        { title: "Help", items: [{ label: "FAQ", href: "/faq" }, { label: "Contact", href: "/contact" }] },
       ]}
       logoText="Sweet Temptation"
       copyrightText="© 2025 Sweet Temptation Intimates"
